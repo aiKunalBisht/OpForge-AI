@@ -9,12 +9,11 @@
 ## CURRENT STATE
 
 ```
-Phase     : Phase 1 — Data Exploration
-Step      : Task 1 dataset explorer updated, waiting for output
-File      : data/explore_task1.py  →  run it, paste output
+Phase     : Phase 2 — Google Colab Training
+Step      : Ready to start — Task 1 first (DistilBERT sentiment)
 Blocked   : No blockers
-Next      : After Task 1 output confirmed → write explore_task2.py
-Last commit: "chore: add task1 dataset explorer"
+Next      : Open colab.research.google.com → T4 GPU → upload processed/task1/ → run training
+Last commit: "feat: task5 tokenised — phase 1 complete"
 ```
 
 ---
