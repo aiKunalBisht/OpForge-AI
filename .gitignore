@@ -1,11 +1,22 @@
-# .gitignore
+# environment
 .env
 venv/
+.venv/
 __pycache__/
 *.pyc
+
+# processed datasets — too large for GitHub, live locally only
+data/processed/
+data/raw/
+
+# model weights — stored on HuggingFace Hub
 models/
 *.pt
 *.bin
 *.safetensors
+*.arrow
+*.parquet
+
+# experiment tracking
 mlruns/
 .cache/
