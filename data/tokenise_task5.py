@@ -4,7 +4,7 @@
 # Input : data/processed/task5_fake_reviews.jsonl (800 records)
 # Output: data/processed/task5/
 
-import os, json
+import os, json, random
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -45,6 +45,8 @@ print(f"Genuine (0): {dist[0]}  |  Fake (1): {dist[1]}")
 # DSA: list slicing — O(n)
 # 70% train, 15% val, 15% test
 total     = len(records)
+random.seed(42)          # seed = reproducible shuffle every time
+random.shuffle(records)  # mixes genuine and fake throughout
 train_end = int(total * 0.70)
 val_end   = int(total * 0.85)
 
